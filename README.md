@@ -32,29 +32,25 @@ I build **zero-dependency open-source AI & MCP infrastructure**, calm privacy-fi
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/LexKurion/lexkurionai"><img src="https://raw.githubusercontent.com/LexKurion/.github/main/assets/icons/lexkurionai.svg" width="32" height="32" align="left" hspace="10" alt="lexkurionai" /><strong>lexkurionai</strong></a><br/>
-      <sub>All AI minds in one place — local MCP bridge sharing notes, files &amp; approved tasks across Claude, Codex &amp; Gemini.</sub>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://github.com/LexKurion/promptleak"><img src="https://raw.githubusercontent.com/LexKurion/.github/main/assets/icons/promptleak.svg" width="32" height="32" align="left" hspace="10" alt="promptleak" /><strong>promptleak</strong></a><br/>
       <sub>Local scanner for credentials, PII &amp; secret references in prompts, logs &amp; MCP transcripts.</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/LexKurion/mcptrim"><img src="https://raw.githubusercontent.com/LexKurion/.github/main/assets/icons/mcptrim.svg" width="32" height="32" align="left" hspace="10" alt="mcptrim" /><strong>mcptrim</strong></a><br/>
       <sub>Audit startup MCP token bloat across 6 AI clients, catch plaintext secrets &amp; sync one canonical config.</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/LexKurion/sessionindex"><img src="https://raw.githubusercontent.com/LexKurion/.github/main/assets/icons/sessionindex.svg" width="32" height="32" align="left" hspace="10" alt="sessionindex" /><strong>sessionindex</strong></a><br/>
       <sub>Local SQLite FTS5 search &amp; 127.0.0.1 web UI over secret-redacted AI coding transcripts.</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/LexKurion/privlab"><img src="https://raw.githubusercontent.com/LexKurion/.github/main/assets/icons/privlab.svg" width="32" height="32" align="left" hspace="10" alt="privlab" /><strong>privlab</strong></a> · <a href="https://lexkurion.com/lab.html">Live</a><br/>
       <sub>100% client-side, zero-server DevTools workbench (leaks, SQL locks, MCP tokens &amp; HMAC-SHA256).</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/LexKurion/localtray"><img src="https://raw.githubusercontent.com/LexKurion/.github/main/assets/icons/localtray.svg" width="32" height="32" align="left" hspace="10" alt="localtray" /><strong>localtray</strong></a><br/>
       <sub>Native Swift 6 / SwiftUI macOS menu-bar monitor for Apple Silicon unified memory &amp; local AI/MCP.</sub>
